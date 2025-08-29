@@ -1,0 +1,67 @@
+body {
+    background: linear-gradient(135deg, #f7b42c, #fc575e);
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+.container {
+    max-width: 400px;
+    margin: 40px auto;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+    padding: 32px 24px;
+    text-align: center;
+}
+h1 {
+    color: #fc575e;
+    margin-bottom: 16px;
+}
+.emoji {
+    font-size: 1.5em;
+}
+.scoreboard {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.2em;
+    margin-bottom: 20px;
+    color: #333;
+}
+.choices {
+    margin-bottom: 20px;
+}
+.choice {
+    font-size: 1.1em;
+    padding: 12px 24px;
+    margin: 0 8px;
+    border: none;
+    border-radius: 8px;
+    background: #f7b42c;
+    color: #fff;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.choice:hover {
+    background: #fc575e;
+}
+.result {
+    font-size: 1.2em;
+    margin-bottom: 16px;
+    min-height: 48px;
+    color: #2d8f85;
+}
+.play-again {
+    padding: 8px 20px;
+    font-size: 1em;
+    border: none;
+    border-radius: 8px;
+    background: #2d8f85;
+    color: #fff;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.play-again:hover {
+    background: #fc575e;
+}
+
+
